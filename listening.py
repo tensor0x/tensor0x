@@ -16,18 +16,18 @@ def clips():
 
 def button(label, samples):
     def peak(i):
-        section = samples[i * len(samples) // 180:(i + 1) * len(samples) // 180]
+        section = samples[i * len(samples) // 177:(i + 1) * len(samples) // 177]
         return 1 + round(24 * (max(map(abs, section)) / 28000) ** 0.58)
 
-    peaks = [peak(i) for i in range(180)]
-    path = "".join(f"M{99+2*i} {54-p}v{2*p}" for i, p in enumerate(peaks))
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="480" height="108" viewBox="0 0 480 108">
+    peaks = [peak(i) for i in range(177)]
+    path = "".join(f"M{115+2*i} {54-p}v{2*p}" for i, p in enumerate(peaks))
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="480" height="148" viewBox="0 -20 480 148">
 <title>Listen to loop {label}</title>
 <rect width="480" height="108" fill="#050505"/>
-<path d="M22 39v30l22-15Z" fill="#eee"/>
-<text x="57" y="68" font-family="monospace" font-size="40" fill="#fff">{label}</text>
+<path d="M18 32v44l31-22Z" fill="#eee"/>
+<text x="62" y="75" font-family="monospace" font-size="59" fill="#fff">{label}</text>
 <path d="{path}" stroke="#ddd" stroke-width="2"/>
-<path d="M99 19h359M99 89h359" stroke="#444"/>
+<path d="M115 15h354M115 93h354" stroke="#444"/>
 </svg>
 """
 

@@ -13,8 +13,8 @@ class ProfileTests(unittest.TestCase):
     def test_links_and_images(self):
         for page in ("README.md", "experiment.md"):
             text = (odd_hit.HERE / page).read_text(encoding="utf-8")
-            for link in re.findall(r'(?:src="|\]\()([^")]+)', text):
-                path = link.removeprefix("https://raw.githubusercontent.com/tensor0x/tensor0x/main/")
+            for link in re.findall(r'(?:href="|src="|\]\()([^")]+)', text):
+                path = re.sub(r"^https://raw\.githubusercontent\.com/tensor0x/tensor0x/(?:main|[a-f0-9]{40})/", "", link.split("?")[0])
                 self.assertTrue((odd_hit.HERE / path).is_file(), link)
 
         for name in ("cover.svg", "waveform.svg"):
