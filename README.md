@@ -3,7 +3,7 @@
 <p align="center">I build small models in Python to understand how they work.<br>
 Try changing the training step, moving a drum hit or rebuilding the discs above.</p>
 
-<p align="center"><samp><a href="https://colab.research.google.com/github/tensor0x/tensor0x/blob/main/lab.ipynb">Run in Colab</a> &nbsp; / &nbsp; <a href="./lab.ipynb">View notebook</a> &nbsp; / &nbsp; <a href="./notes.md">Lab notes</a></samp></p>
+<p align="center"><samp><a href="https://colab.research.google.com/github/tensor0x/tensor0x/blob/main/lab.ipynb">Run in Colab</a> / <a href="./lab.ipynb">Notebook</a> / <a href="./notes.md">Notes</a></samp></p>
 
 <img src="https://raw.githubusercontent.com/tensor0x/tensor0x/7003b4b24ab03af7d6a1916058eac3f1c6431792/spirals.svg" width="100%" alt="Two spirals. The decision boundary after 0, 80 and 400 training steps.">
 
