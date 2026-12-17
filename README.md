@@ -1,13 +1,13 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/tensor0x/tensor0x/64666d6ddcd4d169f77ac6d33b76e5234d8f603a/cover.svg" width="100%" alt="tensor0x — machine learning and security">
+  <img src="https://raw.githubusercontent.com/tensor0x/tensor0x/c05bb4050114d1009a42624e4a63f10364667f89/cover.svg" width="100%" alt="tensor0x — machine learning and security">
 </p>
 
 <p align="center"><samp>which loop has the odd hit?</samp></p>
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/tensor0x/tensor0x/main/loop-A.wav"><img src="https://raw.githubusercontent.com/tensor0x/tensor0x/main/play-A.svg?v=2" width="31%" alt="Listen to loop A"></a>
-  <a href="https://raw.githubusercontent.com/tensor0x/tensor0x/main/loop.wav"><img src="https://raw.githubusercontent.com/tensor0x/tensor0x/main/play-B.svg?v=2" width="31%" alt="Listen to loop B"></a>
-  <a href="https://raw.githubusercontent.com/tensor0x/tensor0x/main/loop-C.wav"><img src="https://raw.githubusercontent.com/tensor0x/tensor0x/main/play-C.svg?v=2" width="31%" alt="Listen to loop C"></a>
+  <a href="https://raw.githubusercontent.com/tensor0x/tensor0x/main/loop-A.wav"><img src="https://raw.githubusercontent.com/tensor0x/tensor0x/c05bb4050114d1009a42624e4a63f10364667f89/play-A.svg" width="31%" alt="Listen to loop A"></a>
+  <a href="https://raw.githubusercontent.com/tensor0x/tensor0x/main/loop.wav"><img src="https://raw.githubusercontent.com/tensor0x/tensor0x/c05bb4050114d1009a42624e4a63f10364667f89/play-B.svg" width="31%" alt="Listen to loop B"></a>
+  <a href="https://raw.githubusercontent.com/tensor0x/tensor0x/main/loop-C.wav"><img src="https://raw.githubusercontent.com/tensor0x/tensor0x/c05bb4050114d1009a42624e4a63f10364667f89/play-C.svg" width="31%" alt="Listen to loop C"></a>
 </p>
 
 <details align="center">
