@@ -11,21 +11,23 @@ import odd_hit
 
 class ProfileTests(unittest.TestCase):
     def test_links_and_images(self):
-        for page in ("README.md", "experiment.md"):
+        for page in ("README.md", "experiment.md", "notes.md"):
             text = (odd_hit.HERE / page).read_text(encoding="utf-8")
             for link in re.findall(r'(?:href="|src="|\]\()([^")]+)', text):
+                if link == "https://colab.research.google.com/github/tensor0x/tensor0x/blob/main/lab.ipynb":
+                    link = "./lab.ipynb"
                 path = re.sub(r"^https://raw\.githubusercontent\.com/tensor0x/tensor0x/(?:main|[a-f0-9]{40})/", "", link.split("?")[0])
                 self.assertTrue((odd_hit.HERE / path).is_file(), link)
 
-        for name in ("cover.svg", "waveform.svg"):
-            svg = ET.parse(odd_hit.HERE / name).getroot()
+        for name in odd_hit.HERE.glob("*.svg"):
+            svg = ET.parse(name).getroot()
             self.assertIn("viewBox", svg.attrib)
             self.assertTrue(svg.findtext("{*}title"))
             for node in svg.iter():
                 self.assertNotIn(node.tag.split("}")[-1], {"script", "foreignObject"})
                 for key, value in node.items():
                     if key.endswith("href"):
-                        self.assertTrue(value.startswith(("#", "data:image/jpeg;base64,")))
+                        self.assertTrue(value.startswith(("#", "data:image/jpeg;base64,", "data:image/png;base64,")))
 
     def test_recording_and_marker(self):
         samples, scores = odd_hit.experiment()
@@ -65,3 +67,4 @@ class ProfileTests(unittest.TestCase):
             svg = (odd_hit.HERE / f"play-{label}.svg").read_text(encoding="utf-8")
             self.assertEqual(svg.strip(), button(label, audio).strip())
         self.assertGreater(scores["B"], 5 * max(scores["A"], scores["C"]))
+

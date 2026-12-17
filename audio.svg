@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1440 116" width="1440" height="116">
+<title>ODD HIT / NEAREST NEIGHBORS</title>
+<style>.scan{animation:sweep 9s linear infinite}@keyframes sweep{from{transform:translateX(0)}to{transform:translateX(1350px)}}@media(prefers-reduced-motion:reduce){.scan{animation:none}}</style>
+<rect width="1440" height="116" fill="#080808"/>
+<rect width="1440" height="98" fill="#e9e9e7"/>
+<g font-family="monospace" fill="#090909">
+<path d="M0 0H157L121 98H0Z"/>
+<text x="66" y="67" font-size="52" text-anchor="middle" fill="white" font-weight="bold">02</text>
+<text x="184" y="68" font-size="55" text-anchor="start" font-family="Arial, sans-serif" font-weight="900" font-style="italic" letter-spacing="-2">ODD HIT</text>
+<text x="1230" y="60" font-size="30" text-anchor="end" letter-spacing="2">NEAREST NEIGHBORS</text>
+<path d="M1276 29v40M1288 29v40M1294 29v40M1306 29v40M1312 29v40M1318 29v40M1330 29v40M1336 29v40M1348 29v40M1354 29v40M1360 29v40M1372 29v40M1378 29v40M1390 29v40M1396 29v40M1402 29v40" stroke="black" stroke-width="5"/>
+</g><g fill="#e9e9e7" font-family="monospace">
+<path d="M38 107H1402" stroke="#626262" stroke-width="2"/>
+<path class="scan" d="M38 107h22" stroke="white" stroke-width="5"/>
+</g></svg>

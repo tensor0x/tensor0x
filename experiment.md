@@ -28,4 +28,4 @@ The highest score falls on **step 23**, about **1.90 seconds** in. Try changing 
 
 Change the ping to a kick by replacing `"*"` with `"K"` in `experiment()`. A kick in the wrong place can still sound like a perfectly ordinary kick to this model. It knows what individual hits sound like, but it has no sense of rhythm.
 
-That distinction matters for security too. An unusual sequence of ordinary events can slip past a detector that looks at each event in isolation. This example always ranks the hits, even in a clean loop. A real alert would also need a threshold tested against normal variation.
+Try comparing the three loops in the [notebook](./lab.ipynb). The model always picks a highest score, even for an unedited loop. To decide whether anything actually changed, it would need a threshold calibrated on clean examples.
