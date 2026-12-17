@@ -47,3 +47,21 @@ class ProfileTests(unittest.TestCase):
             loop = odd_hit.synthesize(pattern[:index] + "*" + pattern[index + 1:], seed=34)
             scores = odd_hit.detect(reference, loop)
             self.assertEqual(scores.index(max(scores)), index)
+
+    def test_listening_challenge(self):
+        from listening import button, clips
+
+        reference = odd_hit.synthesize(odd_hit.PATTERN * 4, seed=78)
+        scores = {}
+        for label, samples in clips().items():
+            name = "loop.wav" if label == "B" else f"loop-{label}.wav"
+            with wave.open(str(odd_hit.HERE / name), "rb") as track:
+                self.assertEqual(track.getframerate(), odd_hit.RATE)
+                self.assertEqual(len(samples), track.getnframes())
+                data = track.readframes(len(samples))
+                audio = struct.unpack(f"<{len(samples)}h", data)
+            self.assertLessEqual(max(abs(x - y) for x, y in zip(samples, audio)), 1)
+            scores[label] = max(odd_hit.detect(reference, audio))
+            svg = (odd_hit.HERE / f"play-{label}.svg").read_text(encoding="utf-8")
+            self.assertEqual(svg.strip(), button(label, audio).strip())
+        self.assertGreater(scores["B"], 5 * max(scores["A"], scores["C"]))

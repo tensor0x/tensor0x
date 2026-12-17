@@ -1,13 +1,19 @@
-<p>
-  <img src="./cover.svg" width="100%" alt="tensor0x — machine learning, AI and security">
+<p align="center">
+  <img src="./cover.svg" width="100%" alt="tensor0x — machine learning and security">
 </p>
 
-I’m learning to code in Python. I’m interested in machine learning and cybersecurity, especially how to spot unusual activity without raising too many false alarms.
+<p align="center"><samp>which loop has the odd hit?</samp></p>
 
-## Spot the odd hit
+<p align="center">
+  <a href="https://raw.githubusercontent.com/tensor0x/tensor0x/main/loop-A.wav"><img src="./play-A.svg" width="31%" alt="Listen to loop A"></a>
+  <a href="https://raw.githubusercontent.com/tensor0x/tensor0x/main/loop.wav"><img src="./play-B.svg" width="31%" alt="Listen to loop B"></a>
+  <a href="https://raw.githubusercontent.com/tensor0x/tensor0x/main/loop-C.wav"><img src="./play-C.svg" width="31%" alt="Listen to loop C"></a>
+</p>
 
-I swapped one hi-hat in a breakbeat for a metallic ping. Can a nearest-neighbor model find it using just loudness, brightness and decay?
+<details align="center">
+<summary><samp>reveal the answer</samp></summary>
+<p><strong>B</strong> — listen for the metallic ping at 1.90 seconds.<br>
+A nearest-neighbor model picked out the same hit at step 23.</p>
+<p><a href="./experiment.md">How it works</a> &nbsp; / &nbsp; <a href="./odd_hit.py">Python source</a></p>
+</details>
 
-<img src="./waveform.svg" width="100%" alt="A 174 BPM drum loop with step 23 marked as the most unusual hit">
-
-[Listen (WAV)](https://raw.githubusercontent.com/tensor0x/tensor0x/main/loop.wav) · [Python](./odd_hit.py) · [How it works](./experiment.md)
